@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Multi-Portal Auth</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Home Page -->
+  <div class="container center" id="home">
+    <h1>Welcome to the Portal System</h1>
+    <p>Select your portal:</p>
+    <div class="portal-links">
+      <a href="#" class="btn">Admin Login</a>
+      <a href="#" class="btn">Staff Login</a>
+      <a href="#" class="btn">Client Sign In / Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Admin Login -->
+  <div class="container form-section" id="admin-login">
+    <h2>Admin Login</h2>
+    <input type="text" id="admin-username" placeholder="Username" />
+    <input type="password" id="admin-password" placeholder="Password" />
+    <button>Login</button>
+    <p class="error" id="admin-error"></p>
+    <a href="#" class="back-btn">← Back</a>
+  </div>
+
+  <!-- Staff Login -->
+  <div class="container form-section" id="staff-login">
+    <h2>Staff Login</h2>
+    <input type="text" id="staff-username" placeholder="Username" />
+    <input type="password" id="staff-password" placeholder="Password" />
+    <button>Login</button>
+    <p class="error" id="staff-error"></p>
+    <a href="#" class="back-btn">← Back</a>
+  </div>
+
+  <!-- Client Auth (Sign In / Sign Up) -->
+  <div class="container form-section" id="client-auth">
+    <h2>Client Sign In / Sign Up</h2>
+    <input type="text" id="client-username" placeholder="Username" />
+    <input type="password" id="client-password" placeholder="Password" />
+    <button>Sign In</button>
+    <button>Sign Up</button>
+    <p class="error" id="client-error"></p>
+    <a href="#" class="back-btn">← Back</a>
+  </div>
+
+  <!-- Dashboards -->
+  <div id="admin" class="portal-section">
+    <header>
+      <h2>Admin Dashboard</h2>
+      <nav><a href="#" class="logout-btn">Logout</a></nav>
+    </header>
+    <main class="dashboard">
+      <div class="card">Manage Users</div>
+      <div class="card">View Reports</div>
+    </main>
+  </div>
+
+  <div id="staff" class="portal-section">
+    <header>
+      <h2>Staff Dashboard</h2>
+      <nav><a href="#" class="logout-btn">Logout</a></nav>
+    </header>
+    <main class="dashboard">
+      <div class="card">Tasks</div>
+      <div class="card">Reports</div>
+    </main>
+  </div>
+
+  <div id="client" class="portal-section">
+    <header>
+      <h2>Client Dashboard</h2>
+      <nav><a href="#" class="logout-btn">Logout</a></nav>
+    </header>
+    <main class="dashboard">
+      <div class="card">Projects</div>
+      <div class="card">Invoices</div>
+    </main>
+  </div>
+
+</body>
+</html>

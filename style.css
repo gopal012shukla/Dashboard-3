@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #c2e308;
+  color: #333;
+}
+
+.container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.center {
+  margin-top: 10%;
+}
+
+.btn, button {
+  display: inline-block;
+  margin: 1rem;
+  padding: 1rem 2rem;
+  background: #333;
+  color: rgb(67, 53, 109);
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+button:hover, .btn:hover {
+  background: #555;
+}
+
+input {
+  display: block;
+  margin: 0.5rem auto;
+  padding: 0.5rem;
+  width: 60%;
+  max-width: 300px;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+.dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  width: 200px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 5px;
+}
+
+.portal-section,
+.form-section {
+  display: none;
+}
+
+.error {
+  color: red;
+  margin-top: 0.5rem;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #888;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  color: white;
+  text-decoration: none;
+}
